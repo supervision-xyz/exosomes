@@ -1,7 +1,0 @@
-﻿spectrum_id,class_label,acquisition_unit_id,data_source,relative_path,baseline_corrected
-NK/example_spectrum,NK,A:EXAMPLE_UNIT,A,NK/example_spectrum.txt,false
-Fibroblast/example_spectrum,Fibroblast,B:EXAMPLE_IMAGE,B,成纤维/example_spectrum.txt,true
-Hair follicle/example_spectrum,Hair follicle,A:EXAMPLE_UNIT,A,毛囊/example_spectrum.txt,false
-Adipose/example_spectrum,Adipose,A:EXAMPLE_UNIT,A,脂肪/example_spectrum.txt,false
-Umbilical cord/example_spectrum,Umbilical cord,A:EXAMPLE_UNIT,A,脐带/example_spectrum.txt,false
-Cartilage/example_spectrum,Cartilage,A:EXAMPLE_UNIT,A,软骨/example_spectrum.txt,false
